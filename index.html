@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>TaskFlow</h1>
+      <p class="subtitle" id="dateDisplay"></p>
+    </header>
+
+    <div class="input-row">
+      <input type="text" id="taskInput" placeholder="Add a new task..." maxlength="100"/>
+      <button id="addBtn">Add</button>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="done">Done</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="footer" id="footer" style="display:none;">
+      <span id="remaining"></span>
+      <button id="clearBtn">Clear done</button>
+    </div>
+
+    <div class="empty" id="empty">No tasks yet. Add one above!</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
